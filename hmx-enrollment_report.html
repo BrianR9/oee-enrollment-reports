@@ -245,7 +245,7 @@
                 the reforecast target is <strong>$350,000</strong>.
                 The revenue chart includes an <strong>OLS linear trend projection</strong>
                 extending to <strong>June 30, 2027</strong> (fiscal year end).
-                Data current as of <strong>November 23, 2026</strong>.
+                Data current as of <strong>November 30, 2026</strong>.
             </p>
         </div>
 
@@ -254,24 +254,24 @@
             <div class="goal-progress-wrap">
                 <div class="goal-progress-label">
                     <span>Original Goal — $300,000</span>
-                    <span style="color:#856404; font-weight:700;">58.0% Complete</span>
+                    <span style="color:#856404; font-weight:700;">61.4% Complete</span>
                 </div>
                 <div class="goal-bar-track">
-                    <div class="goal-bar-fill" style="width:58.0%; background:#FF851B;">
-                        58.0%
+                    <div class="goal-bar-fill" style="width:61.4%; background:#FF851B;">
+                        61.4%
                     </div>
                 </div>
             </div>
             <div class="goal-progress-wrap" style="margin-top:1rem;">
                 <div class="goal-progress-label">
                     <span>Reforecast Goal — $350,000</span>
-                    <span>49.7%</span>
+                    <span>52.6%</span>
                 </div>
                 <div class="goal-bar-track">
                     <div class="goal-bar-fill"
-                         style="width:49.7%;
+                         style="width:52.6%;
                                 background:#FF851B;">
-                        49.7%
+                        52.6%
                     </div>
                 </div>
             </div>
@@ -282,32 +282,32 @@
     <div class="kpi-grid">
         <div class="kpi-card">
             <div class="kpi-label">Cumulative Enrollments</div>
-            <div class="kpi-value">401</div>
-            <div class="kpi-subtext">As of November 23, 2026</div>
+            <div class="kpi-value">424</div>
+            <div class="kpi-subtext">As of November 30, 2026</div>
         </div>
         <div class="kpi-card">
             <div class="kpi-label">Cumulative Revenue</div>
-            <div class="kpi-value">$173,853</div>
-            <div class="kpi-subtext">As of November 23, 2026</div>
+            <div class="kpi-value">$184,231</div>
+            <div class="kpi-subtext">As of November 30, 2026</div>
         </div>
         <div class="kpi-card">
             <div class="kpi-label">Original Goal — $300,000</div>
-            <div class="kpi-value" style="color:#856404;">58.0%</div>
-            <div class="kpi-subtext">$126,147 remaining</div>
-            <span class="kpi-change negative">$126,147 below original</span>
+            <div class="kpi-value" style="color:#856404;">61.4%</div>
+            <div class="kpi-subtext">$115,769 remaining</div>
+            <span class="kpi-change negative">$115,769 below original</span>
         </div>
         <!-- ── Short Course Reforecast Goal KPI card: hidden per request ── -->
         <div class="kpi-card" style="display:none;">
             <div class="kpi-label">Reforecast Goal — $350,000</div>
-            <div class="kpi-value">49.7%</div>
+            <div class="kpi-value">52.6%</div>
             <div class="kpi-subtext">Progress to reforecast target</div>
-            <span class="kpi-change neutral">$176,147 remaining</span>
+            <span class="kpi-change neutral">$165,769 remaining</span>
         </div>
         <div class="kpi-card projection-card">
             <div class="kpi-label">&#9733; Projected June 30 Revenue</div>
-            <div class="kpi-value">$468,582</div>
+            <div class="kpi-value">$466,414</div>
             <div class="kpi-subtext">OLS linear trend to Jun 30, 2027</div>
-            <span class="kpi-change positive">$118,582 above reforecast</span>
+            <span class="kpi-change positive">$116,414 above reforecast</span>
         </div>
     </div>
 
@@ -337,7 +337,7 @@
 <div class="footer">
     <div class="footer-content">
         <p><strong>HMX Course Performance &amp; Fiscal Year Analysis Report</strong></p>
-        <p>Generated on November 30, 2026 at 01:50 PM</p>
+        <p>Generated on November 30, 2026 at 02:24 PM</p>
     </div>
 </div>
 
@@ -405,10 +405,10 @@
     }, {"responsive": true});
 
     // ── Short Course Revenue (goal lines + OLS trend projection) ──────────
-    Plotly.newPlot("sc-revenue-chart", [{"x": ["2026-07-15", "2026-07-20", "2026-07-27", "2026-08-03", "2026-08-17", "2026-08-25", "2026-08-31", "2026-09-07", "2026-09-14", "2026-09-21", "2026-09-28", "2026-10-05", "2026-10-12", "2026-10-19", "2026-10-26", "2026-11-03", "2026-11-09", "2026-11-16", "2026-11-23"], "y": [6559.0, 8960.0, 14751.0, 17721.0, 55267.0, 64994.0, 71676.0, 84527.0, 91680.0, 92787.0, 108436.0, 116423.0, 120383.0, 129021.0, 140629.0, 153895.0, 159686.0, 167631.0, 173853.0], "mode": "lines+markers", "name": "FY27", "line": {"color": "#A51C30", "width": 3}, "marker": {"size": 8}, "hovertemplate": "<b>FY27</b><br>Date: %{x}<br>Cumulative Revenue: $%{y:,.0f}<extra></extra>"}, {"x": ["2026-07-15", "2026-11-23"], "y": [5285.4357442855835, 178690.5614798069], "mode": "lines", "name": "Trend (linear fit)", "line": {"color": "#888888", "width": 2, "dash": "dash"}, "showlegend": true, "hovertemplate": "Trend fit: $%{y:,.0f}<extra></extra>"}, {"x": ["2026-11-23", "2027-06-30"], "y": [178690.5614798069, 468581.57320570946], "mode": "lines", "name": "Projected to Jun 30, 2027", "line": {"color": "#FF6B35", "width": 2.5, "dash": "dot"}, "showlegend": true, "hovertemplate": "Projection: $%{y:,.0f}<extra></extra>"}, {"x": ["2027-06-30"], "y": [468581.57320570946], "mode": "markers", "name": "Jun 30 Est: $468,582", "marker": {"size": 18, "symbol": "star", "color": "#FF6B35", "line": {"color": "#cc4400", "width": 2}}, "showlegend": true, "hovertemplate": "<b>June 30, 2027 \u2014 Projected Year-End</b><br>Revenue: $%{y:,.0f}<extra></extra>"}], {"xaxis": {"title": {"text": "Date", "font": {"size": 14}}, "gridcolor": "#e9ecef", "type": "date"}, "yaxis": {"gridcolor": "#e9ecef", "title": {"text": "Cumulative Revenue ($)", "font": {"size": 14}}, "tickformat": "$,.0f"}, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "yref": "y", "y0": 300000, "y1": 300000, "line": {"color": "#28a745", "width": 2, "dash": "dot"}}, {"type": "line", "xref": "paper", "x0": 0, "x1": 1, "yref": "y", "y0": 350000, "y1": 350000, "line": {"color": "#FF851B", "width": 2.5, "dash": "dash"}}], "annotations": [{"x": 0.01, "xref": "paper", "y": 300000, "yref": "y", "text": "  Original Goal $300,000", "showarrow": false, "xanchor": "left", "yanchor": "bottom", "bgcolor": "rgba(255,255,255,0.85)", "font": {"color": "#856404", "size": 11}}, {"x": 0.01, "xref": "paper", "y": 350000, "yref": "y", "text": "  Reforecast Goal $350,000", "showarrow": false, "xanchor": "left", "yanchor": "bottom", "bgcolor": "rgba(255,255,255,0.85)", "font": {"color": "#FF851B", "size": 11}}, {"x": "2027-06-30", "xref": "x", "y": 468581.57320570946, "yref": "y", "text": "<b>June 30, 2027</b><br><b>$468,582</b><br><i>projected year-end</i>", "showarrow": true, "arrowhead": 2, "arrowcolor": "#FF6B35", "ax": -130, "ay": -65, "bgcolor": "rgba(255, 255, 255, 0.93)", "bordercolor": "#FF6B35", "borderwidth": 1.5, "borderpad": 7, "font": {"color": "#FF6B35", "size": 12}}], "hovermode": "closest", "plot_bgcolor": "#f8f9fa", "paper_bgcolor": "white", "legend": {"title": {"text": "Series", "font": {"size": 12}}, "font": {"size": 11}}}, {"responsive": true});
+    Plotly.newPlot("sc-revenue-chart", [{"x": ["2026-07-15", "2026-07-20", "2026-07-27", "2026-08-03", "2026-08-17", "2026-08-25", "2026-08-31", "2026-09-07", "2026-09-14", "2026-09-21", "2026-09-28", "2026-10-05", "2026-10-12", "2026-10-19", "2026-10-26", "2026-11-03", "2026-11-09", "2026-11-16", "2026-11-23", "2026-11-30"], "y": [6559.0, 8960.0, 14751.0, 17721.0, 55267.0, 64994.0, 71676.0, 84527.0, 91680.0, 92787.0, 108436.0, 116423.0, 120383.0, 129021.0, 140629.0, 153895.0, 159686.0, 167631.0, 173853.0, 184231.0], "mode": "lines+markers", "name": "FY27", "line": {"color": "#A51C30", "width": 3}, "marker": {"size": 8}, "hovertemplate": "<b>FY27</b><br>Date: %{x}<br>Cumulative Revenue: $%{y:,.0f}<extra></extra>"}, {"x": ["2026-07-15", "2026-11-30"], "y": [5597.017284870148, 187290.76713776588], "mode": "lines", "name": "Trend (linear fit)", "line": {"color": "#888888", "width": 2, "dash": "dash"}, "showlegend": true, "hovertemplate": "Trend fit: $%{y:,.0f}<extra></extra>"}, {"x": ["2026-11-30", "2027-06-30"], "y": [187290.76713776588, 466414.49879574776], "mode": "lines", "name": "Projected to Jun 30, 2027", "line": {"color": "#FF6B35", "width": 2.5, "dash": "dot"}, "showlegend": true, "hovertemplate": "Projection: $%{y:,.0f}<extra></extra>"}, {"x": ["2027-06-30"], "y": [466414.49879574776], "mode": "markers", "name": "Jun 30 Est: $466,414", "marker": {"size": 18, "symbol": "star", "color": "#FF6B35", "line": {"color": "#cc4400", "width": 2}}, "showlegend": true, "hovertemplate": "<b>June 30, 2027 \u2014 Projected Year-End</b><br>Revenue: $%{y:,.0f}<extra></extra>"}], {"xaxis": {"title": {"text": "Date", "font": {"size": 14}}, "gridcolor": "#e9ecef", "type": "date"}, "yaxis": {"gridcolor": "#e9ecef", "title": {"text": "Cumulative Revenue ($)", "font": {"size": 14}}, "tickformat": "$,.0f"}, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "yref": "y", "y0": 300000, "y1": 300000, "line": {"color": "#28a745", "width": 2, "dash": "dot"}}, {"type": "line", "xref": "paper", "x0": 0, "x1": 1, "yref": "y", "y0": 350000, "y1": 350000, "line": {"color": "#FF851B", "width": 2.5, "dash": "dash"}}], "annotations": [{"x": 0.01, "xref": "paper", "y": 300000, "yref": "y", "text": "  Original Goal $300,000", "showarrow": false, "xanchor": "left", "yanchor": "bottom", "bgcolor": "rgba(255,255,255,0.85)", "font": {"color": "#856404", "size": 11}}, {"x": 0.01, "xref": "paper", "y": 350000, "yref": "y", "text": "  Reforecast Goal $350,000", "showarrow": false, "xanchor": "left", "yanchor": "bottom", "bgcolor": "rgba(255,255,255,0.85)", "font": {"color": "#FF851B", "size": 11}}, {"x": "2027-06-30", "xref": "x", "y": 466414.49879574776, "yref": "y", "text": "<b>June 30, 2027</b><br><b>$466,414</b><br><i>projected year-end</i>", "showarrow": true, "arrowhead": 2, "arrowcolor": "#FF6B35", "ax": -130, "ay": -65, "bgcolor": "rgba(255, 255, 255, 0.93)", "bordercolor": "#FF6B35", "borderwidth": 1.5, "borderpad": 7, "font": {"color": "#FF6B35", "size": 12}}], "hovermode": "closest", "plot_bgcolor": "#f8f9fa", "paper_bgcolor": "white", "legend": {"title": {"text": "Series", "font": {"size": 12}}, "font": {"size": 11}}}, {"responsive": true});
 
     // ── Short Course Enrollments ───────────────────────────────────────────
-    Plotly.newPlot("sc-enroll-chart", [{"x": ["2026-07-15", "2026-07-20", "2026-07-27", "2026-08-03", "2026-08-17", "2026-08-25", "2026-08-31", "2026-09-07", "2026-09-14", "2026-09-21", "2026-09-28", "2026-10-05", "2026-10-12", "2026-10-19", "2026-10-26", "2026-11-03", "2026-11-09", "2026-11-16", "2026-11-23"], "y": [32.0, 45.0, 64.0, 90.0, 122.0, 149.0, 175.0, 207.0, 216.0, 230.0, 251.0, 272.0, 280.0, 300.0, 326.0, 357.0, 369.0, 387.0, 401.0], "mode": "lines+markers", "name": "FY27", "line": {"color": "#A51C30", "width": 3}, "marker": {"size": 8}, "hovertemplate": "<b>FY27</b><br>Date: %{x}<br>Cumulative Enrollments: %{y:,.0f}<extra></extra>"}], {"xaxis": {"title": {"text": "Date", "font": {"size": 14}}, "gridcolor": "#e9ecef", "type": "date"}, "yaxis": {"gridcolor": "#e9ecef", "title": {"text": "Cumulative Enrollments", "font": {"size": 14}}, "tickformat": ",.0f"}, "hovermode": "closest", "plot_bgcolor": "#f8f9fa", "paper_bgcolor": "white", "legend": {"title": {"text": "Fiscal Year", "font": {"size": 12}}, "font": {"size": 11}}}, {"responsive": true});
+    Plotly.newPlot("sc-enroll-chart", [{"x": ["2026-07-15", "2026-07-20", "2026-07-27", "2026-08-03", "2026-08-17", "2026-08-25", "2026-08-31", "2026-09-07", "2026-09-14", "2026-09-21", "2026-09-28", "2026-10-05", "2026-10-12", "2026-10-19", "2026-10-26", "2026-11-03", "2026-11-09", "2026-11-16", "2026-11-23", "2026-11-30"], "y": [32.0, 45.0, 64.0, 90.0, 122.0, 149.0, 175.0, 207.0, 216.0, 230.0, 251.0, 272.0, 280.0, 300.0, 326.0, 357.0, 369.0, 387.0, 401.0, 424.0], "mode": "lines+markers", "name": "FY27", "line": {"color": "#A51C30", "width": 3}, "marker": {"size": 8}, "hovertemplate": "<b>FY27</b><br>Date: %{x}<br>Cumulative Enrollments: %{y:,.0f}<extra></extra>"}], {"xaxis": {"title": {"text": "Date", "font": {"size": 14}}, "gridcolor": "#e9ecef", "type": "date"}, "yaxis": {"gridcolor": "#e9ecef", "title": {"text": "Cumulative Enrollments", "font": {"size": 14}}, "tickformat": ",.0f"}, "hovermode": "closest", "plot_bgcolor": "#f8f9fa", "paper_bgcolor": "white", "legend": {"title": {"text": "Fiscal Year", "font": {"size": 12}}, "font": {"size": 11}}}, {"responsive": true});
 
 </script>
 </body>
